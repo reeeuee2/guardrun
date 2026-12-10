@@ -36,6 +36,8 @@ Each sample is one JSON object per line with `id` and `output` fields.
 | `--max-findings <n>` | `50` | Cap on printed findings |
 | `--help` | | Print usage |
 
+`--fail-on never` always exits 0, so informational runs stay green in scripts.
+
 ## Exit codes
 
 | Code | Meaning |
